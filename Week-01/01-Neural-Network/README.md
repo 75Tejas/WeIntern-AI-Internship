@@ -1,104 +1,92 @@
-# Handwritten Digit Recognition Using Neural Network from Scratch
+# Handwritten Digit Recognition
+### Neural Network Built From Scratch Using Python & NumPy
 
-## Project Overview
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3.x-blue?logo=python&logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/NumPy-Numerical%20Computing-013243?logo=numpy&logoColor=white" alt="NumPy">
+  <img src="https://img.shields.io/badge/MNIST-Dataset-orange" alt="MNIST">
+  <img src="https://img.shields.io/badge/Accuracy-95.15%25-success" alt="Accuracy">
+  <img src="https://img.shields.io/badge/Status-Completed-brightgreen" alt="Status">
+</p>
 
-This project implements a basic Artificial Neural Network from scratch using Python and NumPy to recognize handwritten digits from 0 to 9.
+<p align="center">
+  <b>A neural network implemented from scratch to recognize handwritten digits (0–9), using NumPy without TensorFlow or PyTorch.</b>
+</p>
 
-The project uses the MNIST dataset, which contains grayscale images of handwritten digits. Each image has a resolution of 28 × 28 pixels.
+---
 
-The objective is to understand and implement the fundamental concepts of neural networks, including forward propagation, activation functions, loss calculation, backpropagation, and gradient descent without using machine learning frameworks such as TensorFlow or PyTorch.
+## 📌 Project Navigation
 
-## Project Objectives
+[Overview](#-overview) · [Architecture](#-neural-network-architecture) · [Results](#-model-performance) · [Installation](#-installation-and-usage) · [Visualizations](#-project-visualizations) · [Testing](#-evaluation) · [Future Improvements](#-future-improvements)
 
-- Understand the fundamentals of artificial neural networks.
-- Implement a neural network using NumPy.
-- Perform forward propagation and backpropagation.
-- Implement ReLU and Softmax activation functions.
-- Calculate categorical cross-entropy loss.
-- Train the model using mini-batch gradient descent.
-- Evaluate performance using accuracy, precision, recall, F1-score, and a confusion matrix.
-- Visualize training progress and predictions.
+---
 
-## Neural Network Architecture
+## 🎯 Overview
 
-The implemented neural network consists of:
+This project focuses on building a basic artificial neural network from scratch to classify handwritten digits using the **MNIST dataset**.
 
-**Input Layer:** 784 neurons (28 × 28 pixels)
+The model receives a grayscale image of a handwritten digit, processes its pixel values through a neural network, and predicts which digit (0–9) the image represents.
 
-**Hidden Layer:** 64 neurons with ReLU activation.
+Unlike projects built using high-level deep learning frameworks, this implementation uses **Python and NumPy** to demonstrate the mathematical foundations and internal working of a neural network.
 
-**Output Layer:** 10 neurons with Softmax activation, representing digits 0–9.
+### Project Highlights
 
-Architecture:
+| Feature | Description |
+|---|---|
+| Dataset | MNIST handwritten digits |
+| Input Image | 28 × 28 grayscale pixels |
+| Input Features | 784 |
+| Hidden Layer | 64 neurons |
+| Output Classes | 10 digits (0–9) |
+| Activation | ReLU and Softmax |
+| Loss Function | Cross-Entropy |
+| Optimization | Gradient Descent |
+| Training Epochs | 5 |
+| Test Accuracy | **95.15%** |
 
-`784 → 64 (ReLU) → 10 (Softmax)`
+---
 
-## Technologies Used
+## 🧠 Neural Network Architecture
 
-- Python
-- NumPy
-- Matplotlib
-- MNIST Dataset
+The network uses a simple feedforward architecture:
 
-The core neural network calculations and training algorithm are implemented using NumPy without TensorFlow, PyTorch, Keras, or Scikit-learn.
+<p align="center">
+  <b>784 Input Neurons → 64 Hidden Neurons → 10 Output Neurons</b>
+</p>
 
-## Dataset
+| Layer | Size | Function |
+|---|---:|---|
+| Input Layer | 784 | Receives flattened image pixels |
+| Hidden Layer | 64 | Extracts useful patterns using ReLU |
+| Output Layer | 10 | Predicts digit probabilities using Softmax |
 
-The project uses the MNIST handwritten digit dataset.
+### How the Model Works
 
-- Training images: 60,000
-- Testing images: 10,000
-- Image dimensions: 28 × 28
-- Number of classes: 10 (digits 0–9)
+1. **Image Input:** A 28 × 28 image is converted into a 784-element vector.
+2. **Forward Propagation:** Pixel values pass through the network layers.
+3. **ReLU Activation:** Introduces non-linearity in the hidden layer.
+4. **Softmax:** Converts output scores into class probabilities.
+5. **Loss Calculation:** Cross-entropy measures prediction error.
+6. **Backpropagation:** Calculates gradients to update network weights.
+7. **Gradient Descent:** Adjusts parameters to reduce the loss.
 
-The dataset is downloaded automatically when the data loader runs.
+### Technologies Used
 
-## Project Structure
+| Technology | Purpose |
+|---|---|
+| Python | Main programming language |
+| NumPy | Matrix operations and neural network calculations |
+| Matplotlib | Graphs and model visualizations |
+| MNIST | Handwritten digit dataset |
+| Git & GitHub | Version control and project hosting |
 
-```text
-digit-recognition-numpy/
-│
-├── data/
-│   └── raw/
-├── src/
-│   ├── data_loader.py
-│   ├── inspect_mnist.py
-│   ├── preprocess.py
-│   ├── model.py
-│   ├── test_model.py
-│   ├── train.py
-│   └── evaluate.py
-│
-├── outputs/
-├── requirements.txt
-├── README.md
-└── .gitignore
-```
+---
 
-## Model Training
+## 📊 Model Performance
 
-The network is trained using:
-
-- Epochs: 5
-- Batch size: 128
-- Learning rate: 0.1
-- Loss function: Categorical Cross-Entropy
-- Optimization: Mini-Batch Gradient Descent
-
-## Model Performance
-
-The model achieved the following results in the recorded training run:
-
-| Evaluation Metric | Result |
-|---|---:|
-| Test Accuracy | 95.15% |
-| Macro Precision | 95.13% |
-| Macro Recall | 95.09% |
-| Macro F1-score | 95.10% |
+The model was trained for five epochs. Training loss decreased consistently throughout the process.
 
 ### Training Loss
-
-The training loss decreased over five epochs:
 
 | Epoch | Training Loss |
 |---|---:|
@@ -108,84 +96,179 @@ The training loss decreased over five epochs:
 | 4 | 0.2026 |
 | 5 | 0.1790 |
 
-## Visualizations
+### Final Evaluation
 
-The project generates the following visualizations:
+<p align="center">
+  <img src="https://img.shields.io/badge/Test%20Accuracy-95.15%25-brightgreen?style=for-the-badge" alt="Test Accuracy">
+</p>
 
-- `training_loss.png` – Training loss over epochs.
-- `confusion_matrix.png` – Actual versus predicted digit classifications.
-- `predictions.png` – Sample handwritten digit predictions.
+| Metric | Result |
+|---|---:|
+| Correct Predictions | 9,515 |
+| Total Test Images | 10,000 |
+| Test Accuracy | **95.15%** |
+| Macro Precision | 95.13% |
+| Macro Recall | 95.09% |
+| Macro F1-Score | 95.10% |
 
-## How to Run the Project
+The model achieved 95.15% accuracy on the test dataset, demonstrating that a neural network implemented with basic numerical operations can perform handwritten digit classification effectively.
+
+---
+
+## 🖼️ Project Visualizations
+
+The project includes visual outputs generated during training and evaluation.
+
+### 1. Training Loss
+
+Shows how the model's training loss decreases across five epochs.
+
+![Training Loss](outputs/training_loss.png)
+
+### 2. Model Predictions
+
+Displays sample handwritten digit images alongside the model's predictions.
+
+![Model Predictions](outputs/predictions.png)
+
+### 3. Confusion Matrix
+
+Visualizes the model's classification performance across all ten digit classes.
+
+![Confusion Matrix](outputs/confusion_matrix.png)
+
+---
+
+## ⚙️ Installation and Usage
+
+### Prerequisites
+
+- Python 3.x
+- pip
+- Git
 
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/digit-recognition-numpy.git
+git clone https://github.com/75Tejas/WeIntern-AI-Internship.git
 ```
 
-### 2. Open the project directory
+### 2. Navigate to the project directory
 
-```bash
-cd digit-recognition-numpy
+```powershell
+cd WeIntern-AI-Internship/Week-01/01-Neural-Network
 ```
 
 ### 3. Create a virtual environment
 
-```bash
+```powershell
 python -m venv .venv
 ```
 
 ### 4. Activate the environment
 
-Windows PowerShell:
-
 ```powershell
-.\.venv\Scripts\Activate.ps1
+.venv\Scripts\Activate.ps1
 ```
 
 ### 5. Install dependencies
 
-```bash
-python -m pip install -r requirements.txt
+```powershell
+pip install -r requirements.txt
 ```
 
-### 6. Train the neural network
+### 6. Verify the environment
 
-```bash
-python src/train.py
+```powershell
+python check_setup.py
 ```
 
-### 7. Evaluate the trained model
+### 7. Run the project
 
-```bash
-python src/evaluate.py
+Run the training script from the `src` directory. The exact command depends on the training script's filename.
+
+---
+
+## 📁 Project Structure
+
+```text
+01-Neural-Network/
+│
+├── src/
+│   └── Neural network source code
+│
+├── outputs/
+│   ├── training_loss.png
+│   ├── predictions.png
+│   └── confusion_matrix.png
+│
+├── .gitignore
+├── README.md
+├── check_setup.py
+├── requirements.txt
+└── setup_test.png
 ```
 
-The training and evaluation visualizations will be saved in the `outputs` directory.
+---
 
-## Learning Outcomes
+## 🔍 Evaluation
 
-Through this project, I developed an understanding of:
+The model was evaluated on the MNIST test dataset using multiple classification metrics.
 
-- How images are represented numerically.
-- How neural network layers process input data.
-- Matrix multiplication in neural networks.
-- Activation functions and probability distributions.
-- Loss calculation and backpropagation.
-- Gradient descent and model optimization.
-- Classification evaluation metrics.
+| Evaluation Metric | Purpose |
+|---|---|
+| Accuracy | Measures overall correct predictions |
+| Precision | Measures how many predicted labels were correct |
+| Recall | Measures how many actual labels were identified correctly |
+| F1-Score | Balances precision and recall |
+| Confusion Matrix | Shows correct and incorrect classifications |
 
-## Conclusion
+The evaluation covered all ten digit classes, from 0 through 9.
 
-This project provided practical experience in implementing an artificial neural network from scratch using NumPy.
+---
 
-It helped develop a foundation in deep learning by implementing the mathematical operations involved in training and evaluating a neural network for handwritten digit classification.
+## 🎓 Learning Outcomes
 
-## Author
+Working on this project helped develop practical understanding of:
 
-MCA Student | Artificial Intelligence and Machine Learning
+- Neural network fundamentals and architecture.
+- Forward propagation and backpropagation.
+- Matrix multiplication and vectorized operations.
+- ReLU and Softmax activation functions.
+- Cross-entropy loss.
+- Gradient descent and parameter optimization.
+- Model training and evaluation.
+- Visualizing machine learning results.
 
-**Project:** AI Internship – Week 1
+---
 
-**Organization:** WEINTERN
+## 🚀 Future Improvements
+
+- Experiment with additional hidden layers and neurons.
+- Compare different learning rates and optimizers.
+- Improve classification accuracy through hyperparameter tuning.
+- Build an interactive interface for handwritten digit prediction.
+- Allow users to upload their own handwritten digit images.
+
+---
+
+## 👨‍💻 Author
+
+**Tejas Vinayak Mahajan**
+
+AI Engineering Intern — WEINTERN
+
+**Project:** Basic Neural Network From Scratch  
+**Domain:** Artificial Intelligence & Machine Learning  
+**Language:** Python  
+**Core Library:** NumPy
+
+---
+
+<p align="center">
+  <b>Built with Python, NumPy, and a curiosity to understand how neural networks work.</b>
+</p>
+
+<p align="center">
+  <a href="https://github.com/75Tejas/WeIntern-AI-Internship">← Back to Main Repository</a>
+</p>
