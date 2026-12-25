@@ -2,16 +2,10 @@
 
 ## Week 01 | Artificial Intelligence & Python Projects
 
-\<p align="center">
-&#x20; \<strong>Three Practical AI Projects • Python • Machine Learning • Algorithmic Intelligence\</strong>
-\</p>
-
-\<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/Internship-WEINTERN-blue?style=for-the-badge](https://img.shields.io/badge/Internship-WEINTERN-blue?style=for-the-badge)" alt="WEINTERN Internship">
-&#x20; \<img src="[https://img.shields.io/badge/Week-01-purple?style=for-the-badge](https://img.shields.io/badge/Week-01-purple?style=for-the-badge)" alt="Week 01">
-&#x20; \<img src="[https://img.shields.io/badge/Language-Python-yellow?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Language-Python-yellow?style=for-the-badge\&logo=python\&logoColor=white)" alt="Python">
-&#x20; \<img src="[https://img.shields.io/badge/Focus-AI%20%7C%20ML-green?style=for-the-badge](https://img.shields.io/badge/Focus-AI%20%7C%20ML-green?style=for-the-badge)" alt="AI and ML">
-\</p>
+![Internship](https://img.shields.io/badge/Internship-WEINTERN-blue?style=for-the-badge)
+![Week](https://img.shields.io/badge/Week-01-purple?style=for-the-badge)
+![Python](https://img.shields.io/badge/Language-Python-yellow?style=for-the-badge&logo=python&logoColor=white)
+![AI and ML](https://img.shields.io/badge/Focus-AI%20%7C%20ML-green?style=for-the-badge)
 
 ---
 
@@ -19,17 +13,17 @@
 
 Welcome to my **Week 01 project collection** for the WEINTERN AI Engineering Internship.
 
-This directory contains three practical projects developed to strengthen my understanding of Artificial Intelligence, Python programming, Neural Networks, Natural Language Processing fundamentals, and intelligent decision-making algorithms.
+This directory contains three practical projects developed to strengthen my understanding of Artificial Intelligence, Machine Learning, Python programming, Natural Language Processing fundamentals, and intelligent decision-making algorithms.
 
-Instead of focusing only on theory, these assignments helped me apply programming concepts by building functional projects, testing implementations, and documenting the development process.
+Throughout this week, I focused on implementing concepts through real projects rather than relying only on theoretical knowledge.
 
 ## 🎯 Week 01 – Project Overview
 
-| Task | Project                                                           | Main Technologies              |    Status   |
-| :--: | ----------------------------------------------------------------- | ------------------------------ | :---------: |
-|  01  | Handwritten Digit Recognition Using a Neural Network from Scratch | Python, NumPy, Neural Networks | ✅ Completed |
-|  02  | Rule-Based Chatbot                                                | Python, Regex, NLP Basics      | ✅ Completed |
-|  03  | AI-Based Tic-Tac-Toe Game                                         | Python, Minimax Algorithm      | ✅ Completed |
+| Task | Project | Technologies | Status |
+|:---:|---|---|:---:|
+| 01 | Handwritten Digit Recognition Using a Neural Network from Scratch | Python, NumPy | ✅ Completed |
+| 02 | Rule-Based Chatbot | Python, Regex, NLP Basics | ✅ Completed |
+| 03 | AI-Based Tic-Tac-Toe Game | Python, Minimax Algorithm | ✅ Completed |
 
 ---
 
@@ -37,23 +31,21 @@ Instead of focusing only on theory, these assignments helped me apply programmin
 
 ## 01. Handwritten Digit Recognition Using a Neural Network from Scratch
 
-\<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/Project-01-blue?style=flat-square](https://img.shields.io/badge/Project-01-blue?style=flat-square)">
-&#x20; \<img src="[https://img.shields.io/badge/NumPy-Neural%20Network-013243?style=flat-square&logo=numpy](https://img.shields.io/badge/NumPy-Neural%20Network-013243?style=flat-square\&logo=numpy)">
-&#x20; \<img src="[https://img.shields.io/badge/Accuracy-95.15%25-success?style=flat-square](https://img.shields.io/badge/Accuracy-95.15%25-success?style=flat-square)">
-\</p>
+![Project 01](https://img.shields.io/badge/Project-01-blue?style=flat-square)
+![NumPy](https://img.shields.io/badge/NumPy-Neural%20Network-013243?style=flat-square&logo=numpy)
+![Accuracy](https://img.shields.io/badge/Accuracy-95.15%25-success?style=flat-square)
 
 ### 📖 Overview
 
-The first project involved developing a basic Artificial Neural Network from scratch using Python and NumPy to recognize handwritten digits.
+Developed a basic Artificial Neural Network from scratch using Python and NumPy to recognize handwritten digits.
 
-The objective was to understand how a neural network processes input data, learns patterns through training, and produces predictions.
+The objective was to understand how neural networks process input data, learn patterns during training, and produce predictions.
 
-Rather than relying on a prebuilt deep learning framework, I implemented the fundamental neural network operations manually.
+The fundamental neural network operations were implemented manually without relying on prebuilt deep learning frameworks.
 
 ### ✨ Key Features
 
-- Implemented a NumPy-based neural network.
+- NumPy-based neural network implementation.
 - Forward propagation.
 - ReLU activation function.
 - Softmax activation function.
@@ -69,7 +61,7 @@ Rather than relying on a prebuilt deep learning framework, I implemented the fun
 - Neural network architecture.
 - Activation functions.
 - Loss functions.
-- Backpropagation.
+- Forward and backward propagation.
 - Gradient descent.
 - Model training and evaluation.
 
@@ -77,30 +69,28 @@ Rather than relying on a prebuilt deep learning framework, I implemented the fun
 
 **Test Accuracy: 95.15%**
 
-The model achieved 95.15% accuracy on the test dataset.
+The neural network achieved 95.15% accuracy on the test dataset.
 
-### 🔗 Project Repository
+### 🔗 Explore the Project
 
-➡️ [Explore Task 01 – Neural Network](./01-Neural-Network/)
+➡️ [01 – Neural Network](./01-Neural-Network/)
 
 ---
 
 ## 02. Rule-Based Chatbot
 
-\<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/Project-02-purple?style=flat-square](https://img.shields.io/badge/Project-02-purple?style=flat-square)">
-&#x20; \<img src="[https://img.shields.io/badge/Python-3.x-yellow?style=flat-square&logo=python](https://img.shields.io/badge/Python-3.x-yellow?style=flat-square\&logo=python)">
-&#x20; \<img src="[https://img.shields.io/badge/Regex-Pattern%20Matching-orange?style=flat-square](https://img.shields.io/badge/Regex-Pattern%20Matching-orange?style=flat-square)">
-&#x20; \<img src="[https://img.shields.io/badge/Tests-15%2F15-success?style=flat-square](https://img.shields.io/badge/Tests-15%2F15-success?style=flat-square)">
-\</p>
+![Project 02](https://img.shields.io/badge/Project-02-purple?style=flat-square)
+![Python](https://img.shields.io/badge/Python-3.x-yellow?style=flat-square&logo=python)
+![Regex](https://img.shields.io/badge/Regex-Pattern%20Matching-orange?style=flat-square)
+![Tests](https://img.shields.io/badge/Tests-15%2F15-success?style=flat-square)
 
 ### 📖 Overview
 
-The second project involved developing a conversational chatbot using predefined rules, keyword mapping, and regular expressions.
+Developed a conversational chatbot using Python, predefined rules, keyword mapping, and regular expressions.
 
-The chatbot processes user messages, identifies their intentions, and returns appropriate predefined responses.
+The chatbot processes user messages, identifies their intentions, and generates appropriate predefined responses.
 
-It also includes fallback responses for messages that do not match any supported intent.
+It also provides fallback responses when an input does not match any supported intent.
 
 ### ✨ Key Features
 
@@ -115,14 +105,14 @@ It also includes fallback responses for messages that do not match any supported
 
 ### 💬 Supported Conversation Topics
 
-| Topic                    | Example                  |
-| ------------------------ | ------------------------ |
-| Greetings                | Hello, Hi, Good morning  |
-| Python                   | What is Python?          |
-| Artificial Intelligence  | What is AI?              |
-| Machine Learning         | Explain Machine Learning |
-| Projects and Internships | Tell me about projects   |
-| Thanks and Goodbye       | Thank you, Bye           |
+| Topic | Example |
+|---|---|
+| Greetings | Hello, Hi, Good morning |
+| Python | What is Python? |
+| Artificial Intelligence | What is AI? |
+| Machine Learning | Explain Machine Learning |
+| Projects and Internships | Tell me about projects |
+| Thanks and Goodbye | Thank you, Bye |
 
 ### 🧠 Concepts Learned
 
@@ -137,32 +127,30 @@ It also includes fallback responses for messages that do not match any supported
 
 ### 🧪 Testing Results
 
-**15/15 test cases passed (100% pass rate).**
+**15/15 test cases passed – 100% pass rate.**
 
-The automated test suite checks different messages and verifies whether the chatbot identifies the expected intent.
+The automated testing script checks different user messages and verifies whether the chatbot identifies the expected intent.
 
-### 🔗 Project Repository
+### 🔗 Explore the Project
 
-➡️ [Explore Task 02 – Rule-Based Chatbot](./02-Rule-Based-Chatbot/)
+➡️ [02 – Rule-Based Chatbot](./02-Rule-Based-Chatbot/)
 
 ---
 
 ## 03. AI-Based Tic-Tac-Toe Game
 
-\<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/Project-03-success?style=flat-square](https://img.shields.io/badge/Project-03-success?style=flat-square)">
-&#x20; \<img src="[https://img.shields.io/badge/Python-3.x-yellow?style=flat-square&logo=python](https://img.shields.io/badge/Python-3.x-yellow?style=flat-square\&logo=python)">
-&#x20; \<img src="[https://img.shields.io/badge/Algorithm-Minimax-blue?style=flat-square](https://img.shields.io/badge/Algorithm-Minimax-blue?style=flat-square)">
-&#x20; \<img src="[https://img.shields.io/badge/AI-Game%20Playing-purple?style=flat-square](https://img.shields.io/badge/AI-Game%20Playing-purple?style=flat-square)">
-\</p>
+![Project 03](https://img.shields.io/badge/Project-03-success?style=flat-square)
+![Python](https://img.shields.io/badge/Python-3.x-yellow?style=flat-square&logo=python)
+![Minimax](https://img.shields.io/badge/Algorithm-Minimax-blue?style=flat-square)
+![AI](https://img.shields.io/badge/AI-Game%20Playing-purple?style=flat-square)
 
 ### 📖 Overview
 
-The third project focuses on developing an AI-powered Tic-Tac-Toe game in which a human player competes against an intelligent computer opponent.
+Developed an AI-based Tic-Tac-Toe game in which a human player competes against an intelligent computer opponent.
 
-The AI uses the **Minimax algorithm** to evaluate possible moves and select an optimal decision.
+The AI uses the **Minimax algorithm** to evaluate possible game states and select optimal moves.
 
-The project demonstrates how Artificial Intelligence can be applied to game-playing through search algorithms, recursion, and decision-making.
+The project demonstrates how Artificial Intelligence can be applied to game-playing through search algorithms, recursion, and intelligent decision-making.
 
 ### ✨ Key Features
 
@@ -189,34 +177,32 @@ The project demonstrates how Artificial Intelligence can be applied to game-play
 
 The project includes separate automated testing modules:
 
-- `test_game.py` – tests game-related functionality.
-- `test_minimax.py` – tests Minimax algorithm functionality.
+- `test_game.py` – Tests game-related functionality.
+- `test_minimax.py` – Tests Minimax algorithm functionality.
 
-### 🔗 Project Repository
+### 🔗 Explore the Project
 
-➡️ [Explore Task 03 – AI-Based Tic-Tac-Toe](./03-AI-Based-Tic-Tac-Toe/)
+➡️ [03 – AI-Based Tic-Tac-Toe](./03-AI-Based-Tic-Tac-Toe/)
 
 ---
 
 # 🛠️ Technologies and Tools
 
-The following technologies and tools were used across the three projects.
-
-| Technology / Tool   | Application                                  |
-| ------------------- | -------------------------------------------- |
-| Python              | Main programming language                    |
-| NumPy               | Neural network implementation                |
+| Technology | Application |
+|---|---|
+| Python | Main programming language |
+| NumPy | Neural network implementation |
 | Regular Expressions | Chatbot text processing and pattern matching |
-| Minimax Algorithm   | AI game decision-making                      |
-| VS Code             | Development environment                      |
-| Git                 | Version control                              |
-| GitHub              | Source code management and project hosting   |
+| Minimax Algorithm | AI game decision-making |
+| VS Code | Development environment |
+| Git | Version control |
+| GitHub | Source code management and project hosting |
 
 ---
 
 # 📚 Key Learning Outcomes
 
-Working on these three projects helped me develop practical knowledge in different areas of Artificial Intelligence.
+These three projects helped me develop practical knowledge in different areas of Artificial Intelligence and software development.
 
 ### 1. Machine Learning and Neural Networks
 
@@ -264,9 +250,6 @@ WeIntern-AI-Internship/
     ├── README.md
     │
     ├── 01-Neural-Network/
-    │   ├── Source code
-    │   ├── Project documentation
-    │   └── Other project files
     │
     ├── 02-Rule-Based-Chatbot/
     │   ├── chatbot.py
@@ -277,7 +260,6 @@ WeIntern-AI-Internship/
     │   └── documentation/
     │
     └── 03-AI-Based-Tic-Tac-Toe/
-        ├── Source code
         ├── tests/
         │   ├── test_game.py
         │   └── test_minimax.py
@@ -294,9 +276,9 @@ WeIntern-AI-Internship/
 
 **Tejas Vinayak Mahajan**
 
-- 4th-Year MCA Student
-- Specialization: Artificial Intelligence and Machine Learning
-- AI Engineering Intern at WEINTERN
+- 4th-Year MCA Student.
+- Specialization: Artificial Intelligence and Machine Learning.
+- AI Engineering Intern at WEINTERN.
 - Interested in Artificial Intelligence, Machine Learning, Python Development, and building practical software projects.
 
 ### 🔗 Connect and Explore
@@ -308,14 +290,14 @@ WeIntern-AI-Internship/
 
 # 🎓 Internship Information
 
-| Detail               | Information            |
-| -------------------- | ---------------------- |
-| Organization         | WEINTERN               |
-| Internship Domain    | AI Engineering         |
-| Week                 | Week 01                |
-| Number of Projects   | 3                      |
-| Programming Language | Python                 |
-| Repository           | WeIntern-AI-Internship |
+| Detail | Information |
+|---|---|
+| Organization | WEINTERN |
+| Internship Domain | AI Engineering |
+| Week | Week 01 |
+| Number of Projects | 3 |
+| Programming Language | Python |
+| Repository | WeIntern-AI-Internship |
 
 ---
 
@@ -333,4 +315,4 @@ Each project contributed to my practical understanding of AI Engineering, proble
 
 ---
 
-\<p align="center">   \<strong>Built with Python and a passion for Artificial Intelligence. 💻🤖\</strong> \</p>
+**Built with Python and a passion for Artificial Intelligence. 💻🤖**
